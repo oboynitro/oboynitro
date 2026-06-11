@@ -62,7 +62,8 @@ I play piano badly, take mathematics seriously, and believe West Africa is about
 - 💼 [LinkedIn](https://www.linkedin.com/in/frank-boakye-79167619b/)
 
 ---
-
+<!--
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=oboynitro&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Frank's GitHub stats" />
 </p>
+-->
